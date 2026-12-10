@@ -117,7 +117,7 @@
 | **10주차** | 연구 주제 기획, 원시자료 전처리 코드 검증 및 데이터 체크, 비가중/가중 비교 분석 | 연구 주제 기획, Table 1 및 각주 작성, 비가중/가중 비교 분석 |
 | **11주차** | Google Colab 복합표본 도메인 로지스틱 회귀분석 코드(`code/11_regression.ipynb`) 구현 및 실행, 모형 1·2 동일 표본($N=25,070$) 추출 검증, GitHub 저장소 커밋 및 문서 정비 | DAG(유향비순환그래프) 인과 구조 및 최소충분보정집합 설계, Table 2 오류(Table 2 Fallacy) 방지 원칙 검토, 분석 결과 해석 및 최종 문서(`docs/11_regression.md`) 검수 |
 | **12주차** | 11주차 주 분석 코드 이관 및 `code/12_sensitivity.ipynb` 전처리·설계 기반 도메인 민감도분석(S-유병률비, S1, S2) 코드 구현 및 실행, GitHub 저장소 커밋 및 수치 검증 | D-1 민감도분석 계획표 설계, Table 3 각주 및 D-3 결과 해석·13주차 최종 보고서 핵심 문장 정리, `docs/12_sensitivity.md` 문서 검수 |
-| **13주차** | `code/12_sensitivity.ipynb` 민감도분석 코드 및 수치 검증, GitHub 저장소 커밋 관리 | `docs/12_sensitivity.md` 및 `docs/13_draft.md` 초안 작성, Table 1·2·3 수치 대조, E-2 점검표 및 E-3 발표 개요 정리 |
+| **13주차** | `code/12_sensitivity.ipynb` 민감도분석 코드 및 수치 검증, GitHub 저장소 커밋 관리, 발표 자료 제작 | `docs/12_sensitivity.md` 및 `docs/13_draft.md` 초안 작성, Table 1·2·3 수치 대조, E-2 점검표 및 E-3 발표 개요 정리 |
 | **14주차** | 전체 코드 노트북(`10_table1`, `11_regression`, `12_sensitivity`) 파일명 정리, 세션 재실행 및 최종 출력값 검증 | 13주차 검토의견·발표 질의응답·동료 평가 반영 최종 보고서(`docs/14_final_report.md`) 작성 및 `README.md`·저장소 정리 |
 
 ---
